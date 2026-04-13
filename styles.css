@@ -1,113 +1,36 @@
-/* Reset básico */
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
 
-/* General */
-body {
-    font-family: Arial, sans-serif;
-    line-height: 1.6;
-}
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: sans-serif; }
 
-/* NAVBAR */
 .navbar {
     display: flex;
     justify-content: space-between;
-    align-items: center;
-    background: #333;
+    padding: 20px 5%;
+    background: hsl(294, 17%, 49%);
     color: white;
-    padding: 15px;
 }
 
-.menu {
-    list-style: none;
-    display: flex;
-    gap: 15px;
+.menu { display: flex; 
+    list-style: none; 
 }
 
-.menu a {
+.menu li a {
     color: white;
     text-decoration: none;
+    padding: 10px 15px;
 }
 
-.menu a:hover {
-    color: #00bcd4;
+.menu li a.active {
+    border-bottom: 2px solid #3498db; /* Resalta en qué página estás */
 }
 
-/* SECCIONES */
 .section {
-    padding: 50px;
+    padding: 80px 10%;
     text-align: center;
 }
 
-/* CATALOGO */
-.catalogo {
-    display: flex;
-    justify-content: center;
-    gap: 20px;
-    flex-wrap: wrap;
-}
-
-.producto {
-    border: 1px solid #ccc;
-    padding: 15px;
-    width: 250px;
-    border-radius: 10px;
-}
-
-/* Placeholder de imagen */
-.img-placeholder {
-    background: #ddd;
-    height: 150px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    margin-bottom: 10px;
-}
-
-/* FORMULARIO */
-.formulario {
+.hero {
+    height: 80vh;
     display: flex;
     flex-direction: column;
-    gap: 10px;
-    max-width: 400px;
-    margin: auto;
-}
-
-.formulario input,
-.formulario textarea {
-    padding: 10px;
-    border: 1px solid #ccc;
-    border-radius: 5px;
-}
-
-.formulario button {
-    background: #333;
-    color: white;
-    border: none;
-    padding: 10px;
-    cursor: pointer;
-}
-
-.formulario button:hover {
-    background: #555;
-}
-
-/* MAPA */
-.mapa {
-    background: #eee;
-    height: 300px;
-    display: flex;
-    align-items: center;
     justify-content: center;
-}
-
-/* FOOTER */
-footer {
-    background: #333;
-    color: white;
-    text-align: center;
-    padding: 15px;
-}
+    background: #f4f4f4;
